@@ -1,0 +1,17 @@
+/* UNIVERSAL*/
+*{
+    color: rgb(204, 59, 59);
+}
+/*ID */
+#s{
+    color: rgb(183, 132, 132);
+}
+/* ID */
+#e{
+    color: rgb(122, 122, 200);
+}
+/*ELEMENT AND GROUP  */
+h1,p{
+    color: rgb(87, 80, 80);
+    text-decoration:underline;
+}

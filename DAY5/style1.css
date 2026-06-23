@@ -1,0 +1,49 @@
+div.section1{
+    color: blue;
+    background-color: bisque;
+
+}
+div.section2{
+    color: brown;
+    background-color: aqua;
+}
+.section1 h1{
+    text-align: center;
+    color: blue;
+    background-color: chartreuse;
+}
+.section2 h1{
+    text-align: center;
+    color: rgb(239, 80, 48);
+    background-color: rgb(193, 153, 178)
+}
+body{
+    background-color: azure;
+}
+.section3 {
+    background-color:indigo;
+    height: 100px;
+}.section4 {
+    background-color: blue;
+    height: 100px;
+}
+.section5 {
+    background-color:green;
+    height: 100px;
+}
+.section6 {
+    background-color:orange;
+    height: 100px;
+}
+.section7 {
+    background-color: red;
+    height: 100px;
+}
+.section8 {
+    background-color:violet;
+    height: 100px;
+}
+.section9 {
+    background-color:yellow;
+    height: 100px;
+}
